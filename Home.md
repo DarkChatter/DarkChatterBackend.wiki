@@ -16,9 +16,9 @@ I'm going to walk through setup for working with our project
 * NPCAP      Should Come with Wireshark
 * Scapy         sudo apt-get install scapy  or pip install scapy  or get from git and install
 
-$ git clone https://github.com/secdev/scapy.git
-$ cd scapy
-$ sudo python setup.py install
+* $ git clone https://github.com/secdev/scapy.git
+* $ cd scapy
+* $ sudo python setup.py install
 
 ## All in one - NO Pip install + PIP Scapy: 
 
